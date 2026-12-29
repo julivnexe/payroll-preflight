@@ -1,6 +1,6 @@
 # California Certified Payroll Preflight · EN / ES
 
-By **Julian Vargas** · [julivn.dev](https://julivn.dev) · [varga.works](https://varga.works)
+By **Julian Vargas** · [julivn.dev](https://julivn.dev)
 
 A bilingual, static review tool for one contractor’s weekly California public works payroll on one project. It compares selected craft/classification rates with the Southern California DIR 2026-2 tables, reconciles deductions and net wages, and produces a prioritized fix list. Each finding includes a source link and a suggested action.
 
