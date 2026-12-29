@@ -1,0 +1,5 @@
+worker,classification,period,straight,daily,saturday,sunday,basic,ot_rate,sat_rate,sun_rate,fringe,gross,tax,fica,other,deductions,net,certified
+Kai D.,Teamster Group I,,0,0,0,2,44.59,,,44.59,37.18,89.18,5,6,0,10,79.18,yes
+J. B.,Operating Engineer Group 1,,0,0,0,4,64.40,,,128.80,39.35,515.20,50,40,0,90,425.20,yes
+,Carpenter,,bad,0,0,0,54.41,,,,29.91,0,0,0,0,0,0,yes
+Nico,Carpenter,1,0,0,4,0,27.21,,30,,29.91,120,10,10,0,20,100,yes

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Payroll Preflight · Julian Vargas</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="src/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <div class="brand">
+          <svg width="34" height="38" viewBox="0 0 34 38" aria-hidden="true">
+            <path d="M3 3h19l9 9v23H3z" fill="#56dfbc" />
+            <path d="M21 3v10h10M9 21l6 6 10-11" fill="none" stroke="#102b3c" stroke-width="3" /></svg
+          >Payroll Preflight
+        </div>
+        <div class="langs">
+          <button id="en" lang="en">EN</button><button id="es" lang="es">ES</button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div>
+          <div class="eyebrow" id="region"></div>
+          <h1 id="heading"></h1>
+        </div>
+        <div id="privacy"></div>
+      </div>
+      <div class="grid">
+        <aside>
+          <section class="panel setup">
+            <h2 id="setup"></h2>
+            <label for="county" id="countyLabel"></label
+            ><select id="county"></select>
+            <label for="craft" id="craftLabel"></label
+            ><select id="craft"></select>
+            <small id="override"></small>
+            <div class="drop" id="drop">
+              <input type="file" id="file" accept=".csv,text/csv" hidden /><button id="upload"></button
+              ><button id="paste"></button>
+            </div>
+            <button id="template" class="link"></button>
+            <div class="samples">
+              <h3 id="samplesLabel"></h3>
+              <div id="samples"></div>
+            </div>
+            <p id="status" role="alert"></p>
+          </section>
+          <details class="panel">
+            <summary id="rateTitle"></summary>
+            <div id="rateData"></div>
+          </details>
+        </aside>
+        <article>
+          <div id="notice"></div>
+          <div class="toolbar">
+            <div>
+              <h2 id="results"></h2>
+              <div id="filename"></div>
+            </div>
+            <div class="exports"><button id="csv"></button><button id="json"></button></div>
+          </div>
+          <div id="metrics" aria-live="polite"></div>
+          <div id="priority"></div>
+          <section class="panel table">
+            <div class="tabletop">
+              <h2 id="list"></h2>
+              <select id="filter"></select>
+            </div>
+            <table>
+              <thead id="thead"></thead>
+              <tbody id="rows"></tbody>
+            </table>
+            <p id="empty"></p>
+          </section>
+          <p id="scope"></p>
+        </article>
+      </div>
+      <footer>
+        <p id="disclaimer"></p>
+        <nav id="sources"></nav>
+        <p>
+          © Julian Vargas · <a href="https://julivn.dev">julivn.dev</a> ·
+          <a href="https://varga.works">varga.works</a>
+        </p>
+      </footer>
+    </main>
+    <dialog>
+      <form id="entry">
+        <h2 id="pasteTitle"></h2>
+        <textarea required id="input" spellcheck="false" aria-labelledby="pasteTitle"></textarea>
+        <div class="exports"><button type="button" id="cancel"></button><button id="run"></button></div>
+      </form>
+    </dialog>
+  </body>
+</html>

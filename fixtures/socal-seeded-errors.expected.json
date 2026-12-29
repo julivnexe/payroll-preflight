@@ -1,0 +1,9 @@
+[
+  [4,"straight","ERROR",3840],
+  [5,"fringe","ERROR",3560],
+  [6,"certification","ERROR"],
+  [7,"saturday","ERROR",19680],
+  [8,"missing","ERROR","net"],
+  [8,"missing","ERROR","fringe"],
+  [null,"ratio","WARNING","Laborer Group 1"]
+]
